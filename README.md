@@ -199,10 +199,16 @@ blurring it like the Gaussian kernel does.
 If you use this code or results, please cite the preprint
 ([Preprint-EN.pdf](Preprint-EN.pdf) / [Preprint-RU.pdf](Preprint-RU.pdf)).
 
+## Application
+
+Computational Mathematics • Inverse Problems • Finite Element Methods • Scientific Computing • NEFU IMI Graduate Student
+
+## Google Colab
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1z-jxrwgliG34Ptz_9gWTG-xN-yq-OiKD?usp=sharing)
+
 ## License
 
 See [LICENSE](LICENSE).
 
-## Application
 
-Computational Mathematics • Inverse Problems • Finite Element Methods • Scientific Computing • NEFU IMI Graduate Student
